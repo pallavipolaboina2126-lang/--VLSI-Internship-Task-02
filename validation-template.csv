@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (T08: reset=0 enable=1 input_a=1 input_b=1),1,Pending,Pending,Add simulator log or screenshot after running
+T02,Missing/unknown input (input_a=X),X,Pending,Pending,Add simulator log or screenshot after running
+T03,Reset-priority constraint (reset=1 enable=1 input_a=1 input_b=1),0,Pending,Pending,Add simulator log or screenshot after running
